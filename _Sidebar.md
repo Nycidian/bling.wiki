@@ -5,6 +5,5 @@
 * Working Classes  
   * [Ring(Wire)](https://github.com/Nycidian/bling/wiki/Ring)  
   * [Chain(Wire)](https://github.com/Nycidian/bling/wiki/Chain)  
-  * [setting?](https://github.com/Nycidian/bling/wiki/Setting)  
   * [Charm](https://github.com/Nycidian/bling/wiki/Charm)  
   
