@@ -5,5 +5,4 @@
 ##Working Classes
 * Ring(Wire)
 * Chain(Wire)
-* Setting?
 * Charm
