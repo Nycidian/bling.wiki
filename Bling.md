@@ -1,5 +1,3 @@
-#Bling
-
 ##Building Classes
 * Wire
 * Cast
