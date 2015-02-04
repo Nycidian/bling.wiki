@@ -6,4 +6,4 @@
   * [Ring(Wire)](https://github.com/Nycidian/bling/wiki/Ring)  
   * [Chain(Wire)](https://github.com/Nycidian/bling/wiki/Chain)  
   * [Charm](https://github.com/Nycidian/bling/wiki/Charm)  
-  * [Locket](https://github.com/Nycidian/bling/wiki/Locket) 
+  * [Locket(Wire)](https://github.com/Nycidian/bling/wiki/Locket) 
