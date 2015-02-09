@@ -9,4 +9,4 @@
 * Costume Bling  
   * [WaxRing](https://github.com/Nycidian/bling/wiki/WaxRing)  
   * [WaxChain](https://github.com/Nycidian/bling/wiki/WaxChain)  
-  * [Zirconium](https://github.com/Nycidian/bling/wiki/Zirconium)  
+  * [CubicZirconia](https://github.com/Nycidian/bling/wiki/CubicZirconia)  
