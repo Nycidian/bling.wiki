@@ -4,6 +4,6 @@ Hello, welcome to Bling's wiki. Within hopefully you will find answers to not on
 
 _____
 
-On the right you will find a link directory of the relevant topics in this module, if you have and questions I suggest looking there first.
+On the right you will find a link directory of the relevant topics in this module, if you have any questions you might look there first.
 
-If you are having trouble answering your question feel free to [add a question to the issue queue](https://github.com/Nycidian/bling/issues/new)
+If you are having trouble answering your question you can [add a question to the issue queue](https://github.com/Nycidian/bling/issues/new)
