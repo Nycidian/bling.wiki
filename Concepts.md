@@ -19,7 +19,7 @@ We now have a simple way to represent both the shape and length of an iterable.
 
 ###Rotation
 
-With rotation our Relational Shape is very close to what we need to check if two ordered iterables are congruent for example: `tuple('c', 'd', 'a', 'b',) ≅ list('b', 'c', 'd', 'a')`. The two relational shapes from these being `['cdab', 'dabc', 'abcd', 'bcda']` and `['bcda', 'cdab', 'dabc', 'abcd']`. Each relational shape contains the same objects but ordered differently, however the order of each equates to rotation which is immaterial for comparing congruence. Hence instead of using a ordered iterable for the outer container a Set can be used keeping in mind that the inner iterables then must be non mutable (strings, tuples, etc.).
+With rotation the Relational Shape is very close to what is needed to check if two ordered iterables are congruent, for example: `tuple('c', 'd', 'a', 'b',) ≅ list('b', 'c', 'd', 'a')`. The two relational shapes from these being `['cdab', 'dabc', 'abcd', 'bcda']` and `['bcda', 'cdab', 'dabc', 'abcd']`. It can be seen that each relational shape contains the same objects but ordered differently, however this order equates to states of rotation which is immaterial for comparing congruence. Hence instead of using a ordered iterable for the outer container a Set can be used keeping in mind that the inner iterables then must be non mutable (strings, tuples, etc.).
 
 ###Translation
 
