@@ -1,13 +1,14 @@
 [Home](https://github.com/Nycidian/bling/wiki)  
-* [Concepts](/home)  
-* Forge
-  * Material
-    * [Cheap](https://github.com/Nycidian/bling/wiki/Cheap) 
-  * Shape
-    * [Bar](https://github.com/Nycidian/bling/wiki/Bar) 
-    * [Band](https://github.com/Nycidian/bling/wiki/Band) 
-    * [Faceted](https://github.com/Nycidian/bling/wiki/Faceted) 
-* Costume Bling  
-  * [WaxRing](https://github.com/Nycidian/bling/wiki/WaxRing)  
-  * [WaxChain](https://github.com/Nycidian/bling/wiki/WaxChain)  
-  * [CubicZirconia](https://github.com/Nycidian/bling/wiki/CubicZirconia)  
+* [Concepts](https://github.com/Nycidian/bling/wiki/Concepts)  
+* [Forge](https://github.com/Nycidian/bling/wiki/Forge)
+  * [Foundations](https://github.com/Nycidian/bling/wiki/Foundations) 
+    * [Iterable](https://github.com/Nycidian/bling/wiki/Foundations) 
+    * [Temporal](https://github.com/Nycidian/bling/wiki/Foundations) 
+  * [Shapes](https://github.com/Nycidian/bling/wiki/Shapes) 
+    * [Rod](https://github.com/Nycidian/bling/wiki/Shapes) 
+    * [Band](https://github.com/Nycidian/bling/wiki/Shapes) 
+    * [Faceted](https://github.com/Nycidian/bling/wiki/Shapes) 
+* [Bling](https://github.com/Nycidian/bling/wiki/Bling)
+  * [Ring](https://github.com/Nycidian/bling/wiki/Bling)  
+  * [Chain](https://github.com/Nycidian/bling/wiki/Bling)  
+  * [Gem](https://github.com/Nycidian/bling/wiki/Bling)  
