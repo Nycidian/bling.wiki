@@ -13,8 +13,6 @@ One method to check an iterables shape and length is to build a relational shape
 
 To see the 'Shape' of a iterable you can build an ordered iterable of ordered iterables or relational shape. Each position will have a list starting with themselves and in order add each further object to their list wrapping around adding those before it to the end. For example with `list('a', 'b', 'c', 'd')` the relational value would look like this `['abcd', 'bcda', 'cdab', 'dabc']`. As can be seen each value in the relational shape contains the entire iterable however rotated to place it's value first, this also means the length is inherent information to each value within the relational shape.
 
-We now have a simple way to represent both the shape and length of an iterable.
-
 ##Checking Congruency
 
 ###Rotation
