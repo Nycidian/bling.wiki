@@ -1,4 +1,5 @@
-[Bling](https://github.com/Nycidian/bling/wiki)  
+[Home](https://github.com/Nycidian/bling/wiki)  
+* [Concepts](/home)  
 * Forge
   * Material
     * [Cheap](https://github.com/Nycidian/bling/wiki/Cheap) 
