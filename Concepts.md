@@ -92,6 +92,5 @@ Once you have a unique position you then can build a Congruent Hash. This is a h
 
 Given `list('a', 'b', 'c', 'd')` the max hash would be 'd' giving this for a relational hash.
 
-`hash(frozenset('dabc', 'dcba'))`
-
+`hash(('Congruent Hash', frozenset('dabc', 'dcba')))`
 
