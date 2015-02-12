@@ -4,11 +4,11 @@ In a geometric sense congruence(≅) means that two shapes have the same size an
 
 When dealing with lists or other ordered iterables one could also look at their congruence. Shape would equate to the relation of each object in the iterable too each other object. Size would equate to the length of the iterable. 
 
-The following would be noticeably true. 
+The following would be blatantly obvious. 
 
-`tuple('a', 'b', 'c', 'd') ≅ list('a', 'b', 'c', 'd')`
+`list('a', 'b', 'c', 'd') ≅ list('a', 'b', 'c', 'd')`
 
-This next comparison would also be true and perhaps not as self-evident.
+This next comparison would also be true and not self-evident at all.
 
 `tuple('b', 'a', 'd', 'c') ≅ list('b', 'c', 'd', 'a')`
 
