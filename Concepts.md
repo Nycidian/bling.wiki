@@ -86,13 +86,12 @@ The above implementation works but with larger iterables grows exponentially at 
 
 We can then find the lowest occurrence in those tuples and repeat adding another place to each inner tuple. Eventually this process will yield unique sets, given multiple unique sets simply hash each and use the one with max value. While much more complicated to code this process will in most cases be linear instead of exponential.
 
-#Relational Hash
+#Congruent Hash
 
-once you have a unique position you then can build a a Relational shape position. This is a hash of a frozenset of two immutable iterables one rotated forward and one rotated backwards. 
+Once you have a unique position you then can build a Congruent Hash. This is a hash of a frozenset containing two immutable iterables created from your original iterable. 
 
 Given `list('a', 'b', 'c', 'd')` the max hash would be 'd' giving this for a relational hash.
 
 `hash(frozenset('dabc', 'dcba'))`
-
 
 
