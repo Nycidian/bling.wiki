@@ -4,9 +4,15 @@ In a geometric sense congruence(≅) means that two shapes have the same size an
 
 When dealing with lists or other ordered iterables one could also look at their congruence. Shape would equate to the relation of each object in the iterable too each other object. Size would equate to the length of the iterable. 
 
-The following would be noticeably true, `tuple('a', 'b', 'c', 'd') ≅ list('a', 'b', 'c', 'd')` but the following would also be true and perhaps not as self-evident `tuple('c', 'd', 'a', 'b',) ≅ list('b', 'c', 'd', 'a')`
+The following would be noticeably true. 
 
-One method to check an iterables shape and length is to build a relational shape. 
+`tuple('a', 'b', 'c', 'd') ≅ list('a', 'b', 'c', 'd')`
+
+This next comparison would also be true and perhaps not as self-evident.
+
+`tuple('b', 'a', 'd', 'c') ≅ list('b', 'c', 'd', 'a')`
+
+One method to check an iterables shape and length can be to build a relational shape. 
 
 
 ##Relational Shape
