@@ -90,7 +90,6 @@ We can then find the lowest occurrence in those tuples and repeat adding another
 
 Once you have a unique position you then can build a Congruent Hash. This is a hash of a frozenset containing two immutable iterables created from your original iterable. 
 
-Given `list('a', 'b', 'c', 'd')` the max hash would be 'd' giving this for a relational hash.
+Given `list('a', 'b', 'c', 'd')` the max hash would be 'd' giving this for a congruent hash.
 
 `hash(('Congruent Hash', frozenset('dabc', 'dcba')))`
-
