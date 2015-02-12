@@ -22,20 +22,20 @@ Reflection is perhaps the easiest to seen an analogy for as a ordered iterable i
 
 ###Rotation
 
-For rotation if you look at an ordered iterable in a [modular](http://en.wikipedia.org/wiki/Modular_arithmetic) fashion you can then rotate it as the list positions wrap around.
+For rotation if [modular arithmetic](http://en.wikipedia.org/wiki/Modular_arithmetic) is used to access the ordered iterable then that iterable can effectively rotate.
  
 
 Keeping the above in mind, the following is true.
 
 `list('a', 'b', 'c', 'd') ≅ list('a', 'b', 'c', 'd')`
 
-The above should be blatantly obvious as they are the same. However, this next comparison would also be true and not self-evident at all.
+The above should be blatantly obvious as two equal objects are congruent. However, the next comparison would also be true and not blatantly self-evident.
 
 `tuple('b', 'a', 'd', 'c') ≅ list('b', 'c', 'd', 'a')`
 
-In this case we can follow the rules to see if the iterable are congruent.
+By using what has been defined above it is possible to show they are congruent.
 
-Translate: Fairly simple, just move the second iterable to a tuple.
+Translation: Use `tuple()` on the second iterable.
 
 `tuple('b', 'a', 'd', 'c') ≅ tuple('b', 'c', 'd', 'a')`
 
@@ -45,12 +45,12 @@ Reflection: Use `reversed()` on the second iterable.
 
 _At this point you likely can see the two lists are congruent._
 
-Rotation: lastly pop the first 3 items on the second iterable and place them in order on the back.
+Rotation: `pop()` the first 3 items on the second iterable and place them in order on the back.
 
 `tuple('b', 'a', 'd', 'c') ≅ tuple('b', 'a', 'd', 'c')`
 
 
-The downfall of this method is you have to know the exact steps to take in to get this which is trivial in the case of translation and reflection but could become monumentally non-trivial in the case of rotation. There is a better solution, a method to check an iterables shape and length independent of its translation, reflection or rotation. 
+The downfall of this method is one has to know the exact steps to take in to get this which is trivial in the case of translation and reflection but could become monumentally non-trivial in the case of rotation. There is a better solution, a method to check an iterables shape and length independent of its translation, reflection or rotation. 
 
 
 ##Relational Shape
@@ -65,18 +65,15 @@ The relational value would look like thus.
 
 `['abcd', 'bcda', 'cdab', 'dabc']` 
 
-As can be seen each value in the relational shape contains the entire iterable however rotated to place it's value first, this also means the length is inherent information to each value within the relational shape.
+As can be seen each value in the relational shape contains the entire iterable with its relational order intact but rotated to place it's value first. This process also puts the length, and reflection as inherent information to each sub iterable within the relational shape. Rotation is also inherent due to each sub iterables order. As rotation does not matter for congruence we no longer need the outer list to be ordered this allows the use of an unordered iterable making it simple to compare two relational shapes regardless of the rotation.
 
-##Checking Congruency
+`set(['abcd', 'bcda', 'cdab', 'dabc'])` 
 
-###Rotation
+One last issue is that the reflection is still buried within each position. To deal with this instead of one iterable per object two must be created, in the above list the following would be created for the an object.
 
-With rotation the Relational Shape is very close to what is needed to check if two ordered iterables are congruent, for example: `tuple('c', 'd', 'a', 'b',) ≅ list('b', 'c', 'd', 'a')`. The two relational shapes from these being `['cdab', 'dabc', 'abcd', 'bcda']` and `['bcda', 'cdab', 'dabc', 'abcd']`. It can be seen that each relational shape contains the same objects but ordered differently, however this order equates to states of rotation which is immaterial for comparing congruence. Hence instead of using a ordered iterable for the outer container a Set can be used keeping in mind that the inner iterables then must be non mutable (strings, tuples, etc.).
+` 'a' -> 'abcd', 'adcb'`
 
-###Translation
+Giving the following set.
 
-Translation equates to changing the outer container of the ordered iterable,  as long as the wrapper object is ordered and iterable it is irrelevant what type or class it is. 
+`set(['abcd', 'adcb', 'bcda', 'badc', 'cdab', 'cbad', 'dabc', 'dcba'])` 
 
-###Reflection
-
-Reflection can be tested by checking a `reversed()` iterable.
