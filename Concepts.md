@@ -84,7 +84,7 @@ The above implementation works but with larger iterables grows exponentially at 
 
 ` frozenset(tuple(iterable[n], iterable[n+1]), tuple(iterable[n], iterable[n-1]))`
 
-We can then find the lowest occurrence in those tuples and repeat adding another place to each inner tuple. Eventually this process will yield unique sets, given multiple unique sets simply hash each and use the one with max value. While much more complicated to code this process will in most cases be linear instead of exponential.
+We can then find the lowest occurrence in those tuples and repeat adding another place to each inner tuple. Eventually this process will yield unique objects, given multiple unique objects, hash each and use the one with max value. While much more complicated to code this process will in almost all cases be linear instead of exponential.
 
 #Congruent Hash
 
