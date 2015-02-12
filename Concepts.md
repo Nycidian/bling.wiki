@@ -77,3 +77,12 @@ Giving the following set.
 
 `set(['abcd', 'adcb', 'bcda', 'badc', 'cdab', 'cbad', 'dabc', 'dcba'])` 
 
+
+##Optimization
+
+The above implementation works but with larger iterables grows exponentially at somewhere near a 2n^2 rate. This can be improved greatly. The most important thing to note is each object within the relational shape contains all the information for the original iteration as far as shape and length. Given this all that needs to be compared are two positions, the problem being that they must be the same position adjusted for any rigid motions. This is simpler than it might seem as we also know that if two iterables are congruent they contain the same objects meaning if we pick any unique object in that iterable in a repeatable manner then if we do the same in another iterable given they are congruent they will be the same object. If we iterate through the iterable and find the object that has the lowest occurrence and then iterate only through those values and create a tuple for each value like thus.
+
+` tuple(tuple(iterable[n], iterable[n+1]), tuple(iterable[n], iterable[n-1]))`
+
+We can then find the lowest occurrence in those tuples and repeat eventually getting a single object. While much more complicated to code this process will in most cases be linear instead of exponential.
+
