@@ -1,5 +1,5 @@
 [Home](https://github.com/Nycidian/bling/wiki)  
-* [Concepts](https://github.com/Nycidian/bling/wiki/Concepts)  
+* [Definitions](https://github.com/Nycidian/bling/wiki/Definitions)  
 * [Forge](https://github.com/Nycidian/bling/wiki/Forge)
   * [Foundations](https://github.com/Nycidian/bling/wiki/Foundations) 
     * [Iterable](https://github.com/Nycidian/bling/wiki/Foundations#Iterable) 
