@@ -1,4 +1,4 @@
-Task|Item|Explanation|Go Ahead|Assigned|Started|Completed
+Task|Item|?|Doit|Assigned|Start|Finish
 :--|:--|:-:|:-:|:-:|:-:|:-:
 00000|Start|[link](/Nycidian/bling/wiki/Task-00000)|:ballot_box_with_check:|Nycidian|02/10/15|02/22/15
 00001|Wiki|[link](/Nycidian/bling/wiki/Task-00001)|:ballot_box_with_check:|Nycidian|02/22/15|
